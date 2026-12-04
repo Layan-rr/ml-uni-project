@@ -10,4 +10,4 @@
 [view Step 3 part 1 Notebook](./step3_part1_190055_Maria.ipynb)
 
 ###Step 3 part 2:
-[view Step 3 part 2 Notebook](./step3_188852_layan.ipynb)
+[view Step 3 part 2 Notebook](./Step3_188852_layan.ipynb)
