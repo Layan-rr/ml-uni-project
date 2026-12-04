@@ -14,3 +14,9 @@
 
 ###Step 3 part 3:
 [view Step 3 part 3 Notebook](./Step3_187465_yara.ipynb)
+
+###Step 4:
+[view Step 4 Notebook](./Step4_190055_Maria.ipynb)
+
+###Step 5:
+[view Step 5 Notebook](./Step5_187465_yara.ipynb)
