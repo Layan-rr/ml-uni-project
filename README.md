@@ -5,3 +5,6 @@
 
 ###Step 2:
 [view Step 2 Notebook](./step2_188852_layan.ipynb)
+
+###Step 3 part 1:
+[view Step 2 Notebook](./step3_part1_190055_Maria.ipynb)
