@@ -11,3 +11,6 @@
 
 ###Step 3 part 2:
 [view Step 3 part 2 Notebook](./Step3_188852_layan.ipynb)
+
+###Step 3 part 3:
+[view Step 3 part 2 Notebook](./Step3_187465_yara.ipynb)
