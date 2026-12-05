@@ -20,3 +20,9 @@
 
 ###Step 5:
 [view Step 5 Notebook](./step5_187465_yara.ipynb)
+
+###Step 6:
+[view Step 6 Notebook](./step6_190055_Maria.ipynb)
+
+###Step 7:
+[view Step 7 Notebook](./step7_188852_layan.ipynb)
