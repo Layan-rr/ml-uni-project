@@ -26,3 +26,6 @@
 
 ###Step 7:
 [view Step 7 Notebook](./step7_188852_layan.ipynb)
+
+###Step 8:
+[view Step 8 Notebook](./step8_188852_layan.ipynb)
