@@ -27,5 +27,8 @@
 ###Step 7:
 [view Step 7 Notebook](./step7_188852_layan.ipynb)
 
-###Step 8:
-[view Step 8 Notebook](./Step8_188852_layan.ipynb)
+###Step 8 and 9:
+[view Step 8 and 9 Notebook](./Step8_188852_layan.ipynb)
+
+###Step 10 and 11:
+[view Step 10 and 11 Notebook](./step10&11_190055_Maria.ipynb)
