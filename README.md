@@ -32,3 +32,11 @@
 
 ###Step 10 and 11:
 [view Step 10 and 11 Notebook](./step10&11_190055_Maria.ipynb)
+
+# phase 2 :-
+
+###Step1:
+[view Step 1 Notebook](./phase2_step1_190055_maria.ipynb)
+
+
+
