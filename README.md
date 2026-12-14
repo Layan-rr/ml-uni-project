@@ -38,5 +38,10 @@
 ###Step1:
 [view Step 1 Notebook](./phase2_step1_190055_maria.ipynb)
 
+###Step2:
+[view Step 2 Notebook](./phase2_step4_layan.ipynb)
+
+
+
 
 
