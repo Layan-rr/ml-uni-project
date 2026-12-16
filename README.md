@@ -35,11 +35,14 @@
 
 # phase 2 :-
 
-###Step1:
-[view Step 1 Notebook](./phase2_step1_190055_maria.ipynb)
+###Step1 ,2, 3:
+[view Step 1,2,3 Notebook](./phase2_step1_190055_maria.ipynb)
 
-###Step2:
-[view Step 2 Notebook](./phase2_step4_layan.ipynb)
+###Step4:
+[view Step 4 Notebook](./phase2_step4_layan.ipynb)
+
+###step5 layan's part:
+[view Step 5 Notebook](./phase2_step5_layan.ipynb)
 
 
 
