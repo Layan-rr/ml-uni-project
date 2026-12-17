@@ -47,5 +47,6 @@
 ###step5 maria's part:
 [view Step 5 Notebook](./phase2_step5_190055_maria.ipynb)
 
-
+###step6 KNN:
+[view Step 5 Notebook](./phase2_188852_layan_step6KNN.ipynb)
 
