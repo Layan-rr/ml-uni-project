@@ -50,3 +50,6 @@
 ###step6 KNN:
 [view Step 6 Notebook](./phase2_188852_layan_step6KNN.ipynb)
 
+###step8 :
+[view Step 6 Notebook](./phase2_step8_187465_YARA.ipynb)
+
