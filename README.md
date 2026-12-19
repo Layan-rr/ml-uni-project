@@ -50,6 +50,12 @@
 ###step6 KNN:
 [view Step 6 Notebook](./phase2_188852_layan_step6KNN.ipynb)
 
+###step 6 Linear models :
+[view Step 6 Notebook](./phase2_step6_linearmodels_190055_maria.ipynb)
+
 ###step8 :
 [view Step 8 Notebook](./phase2_step8_187465_YARA.ipynb)
+
+
+
 
