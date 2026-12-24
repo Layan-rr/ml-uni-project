@@ -41,23 +41,36 @@
 ###Step4:
 [view Step 4 Notebook](./phase2_step4_layan.ipynb)
 
-###step5 layan's part:
+###step5:
 [view Step 5 Notebook](./phase2_step5_layan.ipynb)
 
-###step5 maria's part:
-[view Step 5 Notebook](./phase2_step5_190055_maria.ipynb)
-
-###step5 yara's part :
-[view Step 5 Notebook](./phase2_step8_187465_YARA.ipynb)
-
-###step5 yara's part '2' :
-[view Step 5 Notebook](./Phase2_Step10_1874645_Yara.ipynb)
-
-###step6 KNN:
+###step6:
 [view Step 6 Notebook](./phase2_188852_layan_step6KNN.ipynb)
 
-###step 6 Linear models :
-[view Step 6 Notebook](./phase2_step6_linearmodels_190055_maria.ipynb)
+###step7:
+[view Step 7 Notebook](./phase2_step5_190055_maria.ipynb)
+
+###step8:
+[view Step 8 Notebook](./phase2_step8_187465_YARA.ipynb)
+
+###step9:
+[view Step 9 Notebook](./phase2_layan_9dtree.ipynb)
+
+###step10:
+[view Step 10 Notebook](./Phase2_Step10_1874645_Yara.ipynb)
+
+###step11:
+[view Step 11 Notebook](./phase2_layan_knnreg_11.ipynb)
+
+###step 12:
+[view Step 12 Notebook](./phase2_step6_linearmodels_190055_maria.ipynb)
+
+###step 13:
+[view Step 13 Notebook](./phase2_step13_187465_Yara.ipynb)
+
+###step 14:
+[view Step 14 Notebook](./phase2_tree11_layan.ipynb)
+
 
 
 
