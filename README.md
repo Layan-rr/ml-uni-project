@@ -86,9 +86,11 @@
 ###F24:
 [view F24 Notebook](./phase2_F24_maria.ipynb)
 
-
 ###step 18:
 [view Step 18 Notebook](./phase2_step18_maria.ipynb)
+
+###step 24:
+[view Step 24 Notebook](./phase2_step24_maria.ipynb)
 
 
 
