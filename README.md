@@ -104,7 +104,13 @@
 ###step 24:
 [view Step 24 Notebook](./phase2_step24_maria.ipynb)
 
+## Phase 2 contribution matrix
 
+| Member | Steps |
+|---|---|
+| Layan | 4, 5, 6, 9, 11, 14, 17, 19, 25 |
+| Maria | 1, 2, 3, 7, 12, 18, 20, 22, 24 |
+| Yara | 8, 10, 13, 15, 16, 21, 23, 26 |
 
 
 
