@@ -98,6 +98,9 @@
 ###step 21:
 [view Step 21 Notebook](./PHASE2_STEP21_187465_YARA.ipynb)
 
+###step 22:
+[view Step 22 Notebook](./phase2_step22_maria)
+
 ###step 23:
 [view Step 23 Notebook](./PHASE2_STEP_23_187465_YARA.ipynb)
 
