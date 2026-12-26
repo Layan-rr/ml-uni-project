@@ -89,6 +89,18 @@
 ###step 18:
 [view Step 18 Notebook](./phase2_step18_maria.ipynb)
 
+###step 19:
+[view Step 19 Notebook](./phase2_step19_layan.ipynb)
+
+###step 20:
+[view Step 20 Notebook](./phase2_step20_maria.ipynb)
+
+###step 21:
+[view Step 21 Notebook](./PHASE2_STEP21_187465_YARA.ipynb)
+
+###step 23:
+[view Step 23 Notebook](./PHASE2_STEP_23_187465_YARA.ipynb)
+
 ###step 24:
 [view Step 24 Notebook](./phase2_step24_maria.ipynb)
 
